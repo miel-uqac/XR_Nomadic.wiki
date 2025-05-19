@@ -1,4 +1,5 @@
 # **Body Follows Eye: Unobtrusive Posture Manipulation Through a Dynamic Content Position in Virtual Reality **
+
 | DOF Type   | Axis                 | Undetectable Speed / Displacement                                                                 |
 |------------|----------------------|----------------------------------------------------------------------------------------------------|
 | Translation | x (left/right)       | 3.36 mm/s (slow), 12 mm/blink (range: -0.90 to 0.77 mm/s, -14.78 to 16.76 mm)                      |
@@ -20,7 +21,8 @@
 
 
 # **Expanding the Bounds of Seated Virtual Workspaces**
-Manipulation Techniques Used
+**Manipulation Techniques Used**
+
 | Mapping Condition           | Mechanism                                                              | Purpose / Behavior Affected                                  |
 |----------------------------|------------------------------------------------------------------------|--------------------------------------------------------------|
 | No Assistance (Control)    | No display movement; user must turn full head/neck                     | Baseline; highest fatigue/discomfort                         |
@@ -28,7 +30,7 @@ Manipulation Techniques Used
 | Central Deadzone (±12.5°)  | No motion in center; gain activates outside                            | Stabilizes gaze; some confusion due to mixed motion          |
 | All Displays Have Deadzones| Deadzones in all displays; transitions at edges                        | Perceived as stable; best overall comfort                    |
 
-Manipulation Parameters and Thresholds
+**Manipulation Parameters and Thresholds**
 | Parameter                      | Value / Threshold                           | Effect / Description                                            |
 |-------------------------------|---------------------------------------------|-----------------------------------------------------------------|
 | Peripheral Display Span       | ±120° (5 displays), ±60° (3 displays)       | Unassisted range; may exceed ergonomic comfort                  |
@@ -37,7 +39,7 @@ Manipulation Parameters and Thresholds
 | Transition Motion (Deadzones) | Instantaneous (at display edges)           | Sliding/jumping feel; perceptible transitions                   |
 | Assisted Head Rotation Range  | ±60° (5 displays), ±30° (3 displays)        | Kept within ergonomic comfort limits                            |
 
-Behavioral & Physiological Responses
+**Behavioral & Physiological Responses**
 | Mapping Type        | User Impact                                                               |
 |---------------------|---------------------------------------------------------------------------|
 | No Assistance       | High neck strain, discomfort, especially in 5-display condition            |
