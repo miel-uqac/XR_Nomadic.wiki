@@ -1,4 +1,4 @@
-# Body Follows Eye: Unobtrusive Posture Manipulation Through a Dynamic Content Position in Virtual Reality 
+#Body Follows Eye: Unobtrusive Posture Manipulation Through a Dynamic Content Position in Virtual Reality 
 
 | DOF Type   | Axis                 | Undetectable Speed / Displacement                                                                 |
 |------------|----------------------|----------------------------------------------------------------------------------------------------|
